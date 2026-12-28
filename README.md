@@ -1,4 +1,4 @@
-# ROCm GFX Matrix API (VeriBulletin)
+# VeriBulletin ROCm GFX Compatibility Matrix
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,9 +68,9 @@ The ROCm GFX Matrix API, hosted at rocm-matrix.veribulletin.com, provides a keyl
 
 **Areas:** Company · AMD · ROCm · GFX · Compatibility · JSON
 
-## ROCm GFX Matrix API (VeriBulletin) on APIs.io
+## VeriBulletin ROCm GFX Compatibility Matrix on APIs.io
 
-Everything profiled for ROCm GFX Matrix API (VeriBulletin) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/veribulletin-com/](https://apis.io/providers/veribulletin-com/)** — or go straight to one of the APIs or properties below.
+Everything profiled for VeriBulletin ROCm GFX Compatibility Matrix is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/veribulletin-com/](https://apis.io/providers/veribulletin-com/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (1)
 
@@ -80,17 +80,18 @@ Everything profiled for ROCm GFX Matrix API (VeriBulletin) is published on APIs.
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [ROCm GFX Matrix API (VeriBulletin) Domain Security](https://apis.io/security/veribulletin-com/veribulletin-com-domain-security/)
+- [VeriBulletin ROCm GFX Compatibility Matrix Domain Security](https://apis.io/security/veribulletin-com/veribulletin-com-domain-security/)
+- [VeriBulletin ROCm GFX Compatibility Matrix Vulnerability Disclosure](https://apis.io/security/veribulletin-com/veribulletin-com-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [ROCm GFX Matrix API (VeriBulletin) Plans Pricing](https://apis.io/plans/veribulletin-com/veribulletin-com-plans-pricing/)
+- [VeriBulletin ROCm GFX Compatibility Matrix Plans Pricing](https://apis.io/plans/veribulletin-com/veribulletin-com-plans-pricing/)
 
 ## Where to find this API
 
@@ -100,30 +101,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://rocm-matrix.veribulletin.com/llms.txt)
 - [API reference](https://rocm-matrix.veribulletin.com/api/matrix)
 - [Pricing](https://veribulletin.com/pricing)
+- [Security](https://veribulletin.com/.well-known/security.txt)
 - [Terms of service](https://veribulletin.com/terms)
 - [Privacy policy](https://veribulletin.com/privacy)
+- [Status](https://veribulletin.com/api/health)
 
 ## API Evangelist rating
 
-**Kin Score 22.5** — emerging · rubric 0.27.0 · scored 2026-12-21
+**Kin Score 25.6** — emerging · rubric 0.43.0 · scored 2026-12-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 53.6 |
+| Discoverability | 82.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 15.8 |
-| Developer ergonomics | 16.7 |
-| Access clarity | 60.0 |
+| Operational transparency | 38.1 |
+| Developer ergonomics | 16.3 |
+| Access clarity | 40.9 |
 
-**Agent readiness 3.1** — human-only
+**Agent readiness 2.8** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -131,7 +134,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -142,8 +145,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
 
-**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 21.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/veribulletin-com/](https://apis.io/providers/veribulletin-com/).
 
@@ -151,7 +166,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ROCm GFX Matrix API (VeriBulletin): the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for VeriBulletin ROCm GFX Compatibility Matrix: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
